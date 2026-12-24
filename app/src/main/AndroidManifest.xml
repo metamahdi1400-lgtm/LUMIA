@@ -11,5 +11,15 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <!-- دسترسی به تصاویر در اندروید 13 و بالاتر -->
+<uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+<!-- دسترسی به ویدئوها در اندروید 13 و بالاتر -->
+<uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+
+<!-- دسترسی به تصاویر در اندروید 12 و پایین‌تر -->
+<uses-permission
+    android:name="android.permission.READ_EXTERNAL_STORAGE"
+    android:maxSdkVersion="32" />
     </application>
 </manifest>
